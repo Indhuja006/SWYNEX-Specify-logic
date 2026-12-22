@@ -1,0 +1,6 @@
+Test_ID,Description,Expected,Observed,Status
+T01,Normal operation,1,1,PASS
+T02,Reset active,0,0,PASS
+T03,Enable disabled,0,0,PASS
+T04,Missing input,REJECTED,REJECTED,PASS
+T05,Invalid binary input,REJECTED,REJECTED,PASS
